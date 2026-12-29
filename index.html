@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Timetable Generator</h1>
+        <p>Automatic Weekly Class Timetable Management</p>
+    </header>
+
+    <div class="container">
+
+        <section class="form-box">
+            <h2>Add Subject Details</h2>
+
+            <form id="subjectForm">
+
+                <label>Subject Name</label>
+                <input type="text" id="subject"
+                       placeholder="Enter subject name" required>
+
+                <label>Teacher Name</label>
+                <input type="text" id="teacher"
+                       placeholder="Enter teacher name" required>
+
+                <label>Periods Per Week</label>
+                <input type="number" id="periods"
+                       min="1" max="30" placeholder="Enter periods"
+                       required>
+
+                <button type="submit" id="submitBtn">
+                    Add Subject
+                </button>
+
+            </form>
+        </section>
+
+        <section class="subject-box">
+            <h2>Subject List</h2>
+
+            <div id="subjectList">
+                No subjects added.
+            </div>
+        </section>
+
+        <section class="timetable-box">
+
+            <h2>Weekly Timetable</h2>
+
+            <div class="buttons">
+                <button onclick="generateTimetable()">
+                    Generate Timetable
+                </button>
+
+                <button onclick="saveTimetable()">
+                    Save Timetable
+                </button>
+
+                <button onclick="window.print()">
+                    Print / PDF
+                </button>
+
+                <button class="clear" onclick="clearTimetable()">
+                    Clear Timetable
+                </button>
+            </div>
+
+            <div id="timetable">
+                <p class="message">
+                    Add subjects and click Generate Timetable.
+                </p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Timetable Generator | JavaScript Capstone Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
